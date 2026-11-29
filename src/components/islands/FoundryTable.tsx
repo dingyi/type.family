@@ -120,7 +120,7 @@ export function FoundryTable({ foundries, countries, assets, gitDate }: Props) {
         <div className="flex items-center gap-2">
           <input
             aria-label="Search foundries"
-            className="w-full flex-1 rounded-full border border-border bg-background px-4 py-2 text-base text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-solid focus:outline-foreground focus:outline-offset-2 sm:text-sm"
+            className="w-full flex-1 rounded-full border border-border bg-background px-4 py-2 text-base text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-foreground focus:outline-solid focus:outline-offset-2 sm:text-sm"
             onChange={(e) => handleSearch(e.target.value)}
             placeholder="Search foundries..."
             type="text"
@@ -217,6 +217,7 @@ export function FoundryTable({ foundries, countries, assets, gitDate }: Props) {
                     </td>
                     <td className="px-4 py-2.5 text-right">
                       <a
+                        aria-label={`${foundry.name} website, ${foundry.website}`}
                         className="inline-flex items-center gap-1 text-muted-foreground transition-colors hover:text-foreground"
                         href={`https://${foundry.website}`}
                         rel="noopener noreferrer"
@@ -225,7 +226,7 @@ export function FoundryTable({ foundries, countries, assets, gitDate }: Props) {
                         <span className="hidden font-mono text-xs sm:inline">
                           {foundry.website}
                         </span>
-                        <ExternalLink className="h-3 w-3" />
+                        <ExternalLink aria-hidden="true" className="h-3 w-3" />
                       </a>
                     </td>
                   </tr>

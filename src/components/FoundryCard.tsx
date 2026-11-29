@@ -60,7 +60,7 @@ export function FoundryCard({
   return (
     <a
       className={cn(
-        "group/card relative flex aspect-square items-center justify-center overflow-hidden rounded-lg p-2 transition-transform hover:scale-[1.03] active:scale-[0.97]",
+        "group/card relative flex aspect-square items-center justify-center overflow-hidden rounded-lg p-2 motion-safe:transition-transform motion-safe:active:scale-[0.97] motion-safe:hover:scale-[1.03]",
         fgClass,
         className
       )}

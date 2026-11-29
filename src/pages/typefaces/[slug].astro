@@ -133,7 +133,7 @@ const jsonLd = {
 
       <dl class="space-y-3 font-mono text-xs">
         <div class="flex items-baseline justify-between gap-4 border-border border-b pb-2">
-          <dt class="text-muted-foreground/60 uppercase">Foundry</dt>
+          <dt class="text-muted-foreground uppercase">Foundry</dt>
           <dd class="text-right">
             {localFoundryId ? (
               <a class="text-foreground underline-offset-2 hover:underline" href={`/foundries/${localFoundryId}`}>
@@ -146,7 +146,7 @@ const jsonLd = {
         </div>
         {typeface.designerIds.length > 0 && (
           <div class="flex items-baseline justify-between gap-4 border-border border-b pb-2">
-            <dt class="text-muted-foreground/60 uppercase">Designers</dt>
+            <dt class="text-muted-foreground uppercase">Designers</dt>
             <dd class="text-right text-muted-foreground">
               {creditedDesigners.map((designer, index) => (
                 <>
@@ -165,13 +165,13 @@ const jsonLd = {
         )}
         {typeface.scripts.length > 0 && (
           <div class="flex items-baseline justify-between gap-4 border-border border-b pb-2">
-            <dt class="text-muted-foreground/60 uppercase">Scripts</dt>
+            <dt class="text-muted-foreground uppercase">Scripts</dt>
             <dd class="text-right text-muted-foreground">{typeface.scripts.join(", ")}</dd>
           </div>
         )}
         {typeface.specimenUrl && (
           <div class="flex items-baseline justify-between gap-4 border-border border-b pb-2">
-            <dt class="text-muted-foreground/60 uppercase">Specimen</dt>
+            <dt class="text-muted-foreground uppercase">Specimen</dt>
             <dd class="text-right">
               <a class="inline-flex items-center gap-1 text-foreground underline-offset-2 hover:underline" href={typeface.specimenUrl} rel="noopener noreferrer" target="_blank">
                 View ↗

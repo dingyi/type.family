@@ -156,7 +156,7 @@ export function TypefaceGrid({
         </div>
         <input
           aria-label="Search typefaces"
-          className="w-full rounded-full border border-border bg-background px-4 py-2 text-base text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-solid focus:outline-foreground focus:outline-offset-2 sm:text-sm"
+          className="w-full rounded-full border border-border bg-background px-4 py-2 text-base text-foreground placeholder:text-muted-foreground focus:outline-2 focus:outline-foreground focus:outline-solid focus:outline-offset-2 sm:text-sm"
           onChange={(e) => {
             setSearch(e.target.value);
             resetPage();
@@ -178,7 +178,7 @@ export function TypefaceGrid({
           aria-live="polite"
           className="mb-4 flex items-center gap-3 text-xs"
         >
-          <span className="text-red-700">{loadError}</span>
+          <span className="font-medium text-foreground">{loadError}</span>
           <button
             className="rounded-full bg-muted px-3 py-1 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
             onClick={() => {
@@ -217,7 +217,7 @@ export function TypefaceGrid({
               />
             ) : (
               <div className="flex h-16 items-center justify-center rounded bg-muted/60">
-                <span className="font-mono text-muted-foreground/70 text-xs">
+                <span className="font-mono text-muted-foreground text-xs">
                   {t.classification}
                 </span>
               </div>
